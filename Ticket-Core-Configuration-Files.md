@@ -23,7 +23,7 @@ Example:
     }
 ```
 
-`bi_call_path` can be accessed directly through `config['db']['bi_call_path']`.
+"`bi_call_path`" can be accessed through   `config['db']['bi_call_path']` and NOT `config['db']['files']['bi_call_path']`.
 
 ## `config.json`
 This file contains configurations that are machine/os specific. This include locale settings and complete address directories for output files. It also contains configurations that are private and should not be uploaded in the repository such as account keys and passwords. This should be inside the `ticket_core_private` folder.
