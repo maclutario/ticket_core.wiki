@@ -1,5 +1,5 @@
 # Ticketcore Configuration Files
-This describes the two configuration files that are being used in the ticketcore module
+This describes the two configuration files that are being used in the ticketcore module. These are loaded into the program through `config_loader.py`.
 
 ## `project_config.json`
 This file contains project related configurations that does not change regardless which machine it is running. This should be inside the `ticket_core` folder.
